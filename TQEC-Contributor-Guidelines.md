@@ -1,0 +1,39 @@
+
+Thank you for your interest in contributing to TQEC! These guidelines ensure our codebase remains consistent, readable, and maintainable.
+
+# Getting Started
+
+* Check Existing Issues: Browse our [open issues](https://github.com/QCHackers/tqec/issues) to see if a similar contribution has been suggested or is in progress.
+* Open a New Issue: If you have a new idea or bug fix, open a new issue to discuss it with the project maintainers.
+* Fork the Repository: Fork the repository under your own account, so you can work on your changes in your own space.
+
+# Development
+
+* Branching: Create a new branch with a descriptive name (e.g., feature-new-widget or bugfix-login-issue)
+* Coding Style: We use `eslint` and `pylint`; you should enable these through your code editor.
+* Use clear, descriptive variable and function names. `camelCase` is generally preferred in JavaScript, while `snake_case` is in Python.
+
+# Testing:
+Write unit tests for all new code.
+Ensure existing tests pass.
+
+# Documentation:
+* Update relevant documentation when new features are added. Offer to author wikis.
+* Add inline code comments to explain complex logic.
+
+# Pull Requests
+
+* Write clear, concise descriptions of the problem your pull request solves.
+* Pull requests should generally be less than 500 lines long. While there isn't a hard cap, please acknowledge the time and attention required to review your changes.
+* Provide a detailed description of your changes.
+* Submit pull requests from your personal fork and development branch to the project's `main` branch.
+* Reference the related issue. (If it doesn't already exist, please submit one)
+
+## Code Review:
+* Project maintainers will review your code.
+* Be prepared for constructive feedback to help improve your contribution.
+
+# Additional Considerations
+
+* Communication: Be courteous and responsive in discussions on issues and pull requests.
+* Licensing: Ensure your contributions are compatible with the Apache 2.0 license.
