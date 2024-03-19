@@ -9,7 +9,7 @@ Thank you for your interest in contributing to TQEC! These guidelines ensure our
 
 # Development
 
-* Branching: Create a new branch with a descriptive name (e.g., feature-new-widget or bugfix-login-issue)
+* Branching: Create a new branch with a descriptive name (e.g., `feature-new-widget` or `bugfix-login-blocker`)
 * Coding Style: We use `eslint` and `pylint`; you should enable these through your code editor.
 * Use clear, descriptive variable and function names. `camelCase` is generally preferred in JavaScript, while `snake_case` is in Python.
 
