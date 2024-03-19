@@ -43,3 +43,5 @@ Ensure existing tests pass.
 
 * Communication: Be courteous and responsive in discussions on issues and pull requests.
 * Licensing: Ensure your contributions are compatible with the Apache 2.0 license.
+
+Thank you for your interest in contributing to TQEC!
