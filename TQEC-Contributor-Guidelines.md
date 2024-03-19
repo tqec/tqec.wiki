@@ -13,9 +13,6 @@ These guidelines help ensure our codebase remains consistent, readable, and main
 * Coding Style: We use `eslint` and `pylint`; you should enable these through your code editor.
 * Use clear, descriptive variable and function names. `camelCase` is generally preferred in JavaScript, while `snake_case` is in Python.
 
-# Testing:
-Write unit tests for all new code.
-Ensure existing tests pass.
 
 # Documentation:
 * Update relevant documentation when new features are added. Offer to author wikis.
@@ -33,6 +30,13 @@ Ensure existing tests pass.
 ## Code Review:
 * Project maintainers will review your code.
 * Be prepared for constructive feedback to help improve your contribution.
+
+# Testing:
+
+🛠️ **Unit/integration testing and CI/CD infrastructure is under construction, but adding tests helps ensure your code works**
+
+Write unit tests for all new code.
+Ensure existing tests pass.
 
 # Additional Considerations
 
