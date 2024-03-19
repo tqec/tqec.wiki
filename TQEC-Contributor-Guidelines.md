@@ -1,5 +1,5 @@
 
-Thank you for your interest in contributing to TQEC! These guidelines ensure our codebase remains consistent, readable, and maintainable.
+These guidelines help ensure our codebase remains consistent, readable, and maintainable.
 
 # Getting Started
 
@@ -28,6 +28,7 @@ Ensure existing tests pass.
 * Provide a detailed description of your changes.
 * Submit pull requests from your personal fork and development branch to the project's `main` branch.
 * Reference the related issue. (If it doesn't already exist, please submit one)
+* Organization members should assign their active tasks to an existing project and milestone; if you're contributing regularly, you can be made a member if desired.
 
 ## Code Review:
 * Project maintainers will review your code.
