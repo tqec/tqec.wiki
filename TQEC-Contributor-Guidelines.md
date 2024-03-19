@@ -10,7 +10,7 @@ These guidelines help ensure our codebase remains consistent, readable, and main
 # Development
 
 * Branching: Create a new branch with a descriptive name (e.g., `recolor-qubits` or `bugfix-login-blocker`)
-* Coding Style: We use `eslint` and `pylint`; you should enable these through your code editor.
+* Coding Style: We use `eslint` and `pylint`.
 * Use clear, descriptive variable and function names. `camelCase` is generally preferred in JavaScript, while `snake_case` is in Python.
 
 
@@ -23,6 +23,7 @@ These guidelines help ensure our codebase remains consistent, readable, and main
 * Write clear, concise descriptions of the problem your pull request solves.
 * Pull requests should generally be less than 500 lines long. While there isn't a hard cap, please acknowledge the time and attention required to review your changes.
 * Provide a detailed description of your changes.
+* All code must follow the style guide specified in `.eslintrc` or `.pylintrc`.
 * Submit pull requests from your personal fork and development branch to the project's `main` branch.
 * Reference the related issue. (If it doesn't already exist, please submit one)
 * Organization members should assign their active tasks to an existing project and milestone; if you're contributing regularly, you can be made a member if desired.
