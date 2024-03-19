@@ -3,7 +3,7 @@ These guidelines help ensure our codebase remains consistent, readable, and main
 
 ## Getting Started
 
-* Check Existing Issues: Browse our [open issues](https://github.com/QCHackers/tqec/issues) to see if a similar contribution has been suggested or is in progress.
+* Check Existing Issues: Browse the [open issues folder](https://github.com/QCHackers/tqec/issues) to see if a similar contribution has been suggested or is in progress.
 * Open a New Issue: If you have a new idea or bug fix, open a new issue to discuss it with the project maintainers.
 * Fork the Repository: Fork the repository under your own account, so you can work on your changes in your own space.
 
