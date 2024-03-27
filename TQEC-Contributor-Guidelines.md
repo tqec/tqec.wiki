@@ -31,6 +31,7 @@ These guidelines help ensure our codebase remains consistent, readable, and main
 ### Code Review:
 * Project maintainers will review your code.
 * Be prepared for constructive feedback to help improve your contribution.
+* When you have finished addressing changes, request a re-review.
 
 ## Testing:
 
