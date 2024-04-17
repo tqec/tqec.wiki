@@ -20,7 +20,7 @@ These guidelines help ensure our codebase remains consistent, readable, and main
 
 ## Pull Requests
 
-* Write clear, concise descriptions of the problem your pull request solves.
+* Write clear, concise descriptions of the problem your pull request solves. **Do not duplicate existing functionality in the `main` branch.**
 * Pull requests should generally be less than 500 lines long. While there isn't a hard cap, please acknowledge the time and attention required to review your changes.
 * Provide a detailed description of your changes.
 * All code must follow the style guide specified in `.eslintrc` or `.pylintrc`.
