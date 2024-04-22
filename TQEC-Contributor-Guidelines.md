@@ -35,14 +35,14 @@ These guidelines help ensure our codebase remains consistent, readable, and main
 
 ## Testing:
 
-🛠️ **Unit/integration testing and CI/CD infrastructure is under construction, but adding tests helps ensure your code works**
+🛠️ **Unit/integration testing and CI/CD infrastructure is under construction, and adding tests helps ensure your code works as advertised.**
 
-Write unit tests for all new code.
-Ensure existing tests pass.
+* Write unit tests for all new code.
+* Ensure existing tests pass.
 
 ## Additional Considerations
 
 * Communication: Be courteous and responsive in discussions on issues and pull requests.
 * Licensing: Ensure your contributions are compatible with the Apache 2.0 license.
 
-Thank you for your interest in contributing to TQEC!
+*Thank you for contributing to TQEC!*
